@@ -1,0 +1,404 @@
+{
+  "version": 1,
+  "settings": [
+    {
+      "id": "place",
+      "section": "keys",
+      "key": "place",
+      "type": "string",
+      "default": "insert",
+      "restart": true,
+      "description": "Turn build mode on. In build mode a ghost shows where the selected part would go; left click (or this key) places it, right click removes the part you look at, the wheel or 1-9 pick a part from the hotbar, J/K/L turn it, U/I/O flip it, middle click takes another of the part you look at, X is the eraser, Ctrl+Z / Ctrl+Y undo and redo, Esc leaves. While building, those mouse buttons and keys go to Build Mode, not the game.\nA single key: a letter, f1 to f24, or a name like insert. On a keyboard without Insert (60%), for example lbracket (the [ key on a US keyboard)."
+    },
+    {
+      "id": "inventory",
+      "section": "keys",
+      "key": "inventory",
+      "type": "string",
+      "default": "tab",
+      "restart": true,
+      "description": "In build mode: open or close the parts panel. It frees the mouse and shows every part of the workbench inventory above the hotbar, in its drawers (the list on the left jumps, the wheel scrolls, the box at the top right searches): click a part to take it in hand, or drag it onto a hotbar slot (or hold the mouse over it and press 1-9) to put it on that key. Click a hotbar slot to select it, drag one onto another to swap them. Esc also closes it. Changes to the hotbar are saved at once.\nA letter, f1 to f24, or a name like tab (not a key Build Mode already uses: 1-9, J/K/L, U/I/O, X, Esc, place, undo, release)."
+    },
+    {
+      "id": "mirror",
+      "section": "keys",
+      "key": "mirror",
+      "type": "string",
+      "default": "n",
+      "restart": true,
+      "description": "In build mode: turn the mirror plane on: left/right, up/down, front/back, then off. Everything you place or remove is mirrored across it.\nA letter, f1 to f24, or a name like tab (not a key Build Mode already uses)."
+    },
+    {
+      "id": "mirror_here",
+      "section": "keys",
+      "key": "mirror_here",
+      "type": "string",
+      "default": "b",
+      "restart": true,
+      "description": "In build mode: move the mirror plane through the block you look at.\nA letter, f1 to f24, or a name like tab (not a key Build Mode already uses)."
+    },
+    {
+      "id": "paint",
+      "section": "keys",
+      "key": "paint",
+      "type": "string",
+      "default": "p",
+      "restart": true,
+      "description": "In build mode: take the spray can in hand or put it away. With the can: hold the left button to paint what you look at, right click takes the colour there, 1-9 or the wheel pick a colour, X changes the width (one face, 3 wide, 5 wide, whole block), the parts panel key opens the colours.\nA letter, f1 to f24, or a name like tab (not a key Build Mode already uses)."
+    },
+    {
+      "id": "wire",
+      "section": "keys",
+      "key": "wire",
+      "type": "string",
+      "default": "g",
+      "restart": true,
+      "description": "In build mode: take the wiring tool or put it away. With it: click a node, then the node to wire it to (hold and drag works too); the same two again removes the wire. Right click lets go, Shift keeps the first node, the wheel picks between nodes in one spot, X shows one type at a time.\nA letter, f1 to f24, or a name like tab (not a key Build Mode already uses)."
+    },
+    {
+      "id": "move",
+      "section": "keys",
+      "key": "move",
+      "type": "string",
+      "default": "h",
+      "restart": true,
+      "description": "In build mode: show the move arrows or put them away. Hold the left button on an arrow and drag: the whole build moves that way in whole blocks, at most 4 each way from where you opened it. Right click brings the arrows to where you look.\nA letter, f1 to f24, or a name like tab (not a key Build Mode already uses)."
+    },
+    {
+      "id": "settings",
+      "section": "keys",
+      "key": "settings",
+      "type": "string",
+      "default": "t",
+      "restart": true,
+      "description": "In build mode: look at a part and press it to change that part's settings (tyre grip, seat labels, engine power and so on). Again, or Esc: closes the window.\nA letter, f1 to f24, or a name like tab (not a key Build Mode already uses)."
+    },
+    {
+      "id": "vehicles",
+      "section": "keys",
+      "key": "vehicles",
+      "type": "string",
+      "default": "y",
+      "restart": true,
+      "description": "In build mode: save the build you work on as a vehicle file, or with no build open load one of your saved vehicles.\nA letter, f1 to f24, or a name like tab (not a key Build Mode already uses)."
+    },
+    {
+      "id": "help",
+      "section": "keys",
+      "key": "help",
+      "type": "string",
+      "default": "slash",
+      "restart": true,
+      "description": "In build mode: a card with all keys. slash is the / (?) key.\nA letter, a sign, f1 to f24, or a name like tab (not a key Build Mode already uses). none = no key."
+    },
+    {
+      "id": "undo",
+      "section": "keys",
+      "key": "undo",
+      "type": "string",
+      "default": "delete",
+      "restart": true,
+      "description": "Take back the last thing you did: a part, a whole drag, or a removal. Keyboard without this key (60%)? Take one you do not use in the game and set nowhere else here, for example rbracket (the ] key on a US keyboard)."
+    },
+    {
+      "id": "release",
+      "section": "keys",
+      "key": "release",
+      "type": "string",
+      "default": "end",
+      "restart": true,
+      "description": "Turn the build into a normal vehicle (it falls and can be driven) and end the build. Keyboard without this key (60%)? Take one you do not use in the game and set nowhere else here, for example apostrophe (on a US keyboard)."
+    },
+    {
+      "id": "start_distance",
+      "section": "build",
+      "key": "start_distance",
+      "type": "int",
+      "min": 1,
+      "max": 20,
+      "default": 4,
+      "restart": true,
+      "description": "How far in front of you the first part appears at most, in metres. It stops at the ground or at a wall you aim at."
+    },
+    {
+      "id": "reach",
+      "section": "build",
+      "key": "reach",
+      "type": "int",
+      "min": 2,
+      "max": 50,
+      "default": 12,
+      "restart": true,
+      "description": "How far you can reach to add a part, in metres."
+    },
+    {
+      "id": "respawn_delay_ms",
+      "section": "build",
+      "key": "respawn_delay_ms",
+      "type": "int",
+      "min": 0,
+      "max": 2000,
+      "default": 300,
+      "restart": true,
+      "description": "Wait this long after your last change before the whole build is respawned, in milliseconds, so quick clicks cost one respawn. Parts not in the world yet show a light blue outline. 0 respawns at once. Most parts you add don't need it: they appear in a small copy of their own after about a tenth of a second."
+    },
+    {
+      "id": "respawn_ms_per_part",
+      "section": "build",
+      "key": "respawn_ms_per_part",
+      "type": "int",
+      "min": 0,
+      "max": 10,
+      "default": 1,
+      "restart": true,
+      "description": "While other players are connected, big builds wait longer before respawning: this many milliseconds more per part, because every respawn is sent to them. Capped by respawn_delay_max_ms. Not used when you play alone."
+    },
+    {
+      "id": "respawn_delay_max_ms",
+      "section": "build",
+      "key": "respawn_delay_max_ms",
+      "type": "int",
+      "min": 300,
+      "max": 15000,
+      "default": 4000,
+      "restart": true,
+      "description": "The longest a build waits after your last click before it respawns, in milliseconds."
+    },
+    {
+      "id": "split_hulls",
+      "section": "build",
+      "key": "split_hulls",
+      "type": "int",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "restart": true,
+      "description": "1 = also edit hulls near the sea in several copies: removing parts from a big ship is faster, but water shows inside it until End."
+    },
+    {
+      "id": "pick_rotation",
+      "section": "build",
+      "key": "pick_rotation",
+      "type": "int",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "restart": true,
+      "description": "Middle click on a part: 0 = it comes in hand unturned, as in the workbench; 1 = turned and flipped like the one you clicked."
+    },
+    {
+      "id": "ctrl_pick",
+      "section": "build",
+      "key": "ctrl_pick",
+      "type": "int",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "restart": true,
+      "description": "1 = Ctrl + left click does the same as middle click (takes the part or colour you look at), as in the workbench. Off because Ctrl is also crouch."
+    },
+    {
+      "id": "soft_spray",
+      "section": "build",
+      "key": "soft_spray",
+      "type": "int",
+      "min": 0,
+      "max": 1,
+      "default": 1,
+      "restart": true,
+      "description": "1 = the spray can is soft: it mixes with the paint that is there and fades out to the edge. 0 = solid colour. J switches it in the game."
+    },
+    {
+      "id": "lit_paint",
+      "section": "build",
+      "key": "lit_paint",
+      "type": "int",
+      "min": 0,
+      "max": 1,
+      "default": 1,
+      "restart": true,
+      "description": "1 = fresh paint gets the game's light and shadows, so it looks as it will once applied. 0 = drawn flat over the picture (use it if fresh paint looks wrong with a graphics mod)."
+    },
+    {
+      "id": "can_in_hand",
+      "section": "build",
+      "key": "can_in_hand",
+      "type": "int",
+      "min": 0,
+      "max": 1,
+      "default": 1,
+      "restart": true,
+      "description": "1 = the spray can is a real object in your character's hand (only you see it; your items stay as they are). 0 = a picture at the bottom of the screen."
+    },
+    {
+      "id": "show_keys",
+      "section": "build",
+      "key": "show_keys",
+      "type": "int",
+      "min": 0,
+      "max": 1,
+      "default": 1,
+      "restart": true,
+      "description": "1 = the card with all keys opens by itself the next time you enter build mode. Closing it sets this to 0."
+    },
+    {
+      "id": "join_message",
+      "section": "build",
+      "key": "join_message",
+      "type": "int",
+      "min": 0,
+      "max": 1,
+      "default": 1,
+      "restart": true,
+      "description": "1 = a line after you join a world says which key starts building."
+    },
+    {
+      "id": "can_hold",
+      "section": "build",
+      "key": "can_hold",
+      "type": "string",
+      "default": "-0.02,0.12,0.40",
+      "restart": true,
+      "description": "Where the hand with the spray can is held, in metres: right, up, forward."
+    },
+    {
+      "id": "paint_colors",
+      "section": "build",
+      "key": "paint_colors",
+      "type": "string",
+      "default": "FFFFFF,A0A5AA,3C4046,0C0C0C,C81E1E,F07814,F5C814,28963C,0059FF",
+      "restart": true,
+      "description": "The spray can's colours on keys 1-9, as RRGGBB, comma separated. The colour panel in the game writes this too."
+    },
+    {
+      "id": "attach_rule",
+      "section": "build",
+      "key": "attach_rule",
+      "type": "enum",
+      "choices": [
+        "warn",
+        "strict",
+        "off"
+      ],
+      "default": "warn",
+      "restart": true,
+      "description": "The ghost is green where the new part's faces connect to your build and amber where it only touches (against a wedge's slope, or a side with no surface). warn: amber still places, with a note. strict: amber is refused. off: no check. The game keeps parts that only touch, so this is only a building aid."
+    },
+    {
+      "id": "hotbar",
+      "section": "build",
+      "key": "hotbar",
+      "type": "string",
+      "default": "01_block,02_wedge,05_wedge_2,08_wedge_4,03_pyramid,04_invpyramid,06_pyramid_2,07_invpyramid_2,window_1x1",
+      "restart": true,
+      "description": "The parts on keys 1-9: definition names (the file names in the game's rom/data/definitions, e.g. 01_block, fluid_tank_large), comma separated. The parts panel writes this too. An empty name keeps that slot's default. A name this world doesn't have (a part from a mod that is off here, or a typo) leaves the key empty until it is there."
+    },
+    {
+      "id": "debug_markers",
+      "section": "build",
+      "key": "debug_markers",
+      "type": "int",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "restart": true,
+      "description": "Debug boxes for testing: white outlines where the mod thinks your parts are, and a yellow box at your character position. 1 = on, 0 = off."
+    },
+    {
+      "id": "mod_parts",
+      "section": "build",
+      "key": "mod_parts",
+      "type": "int",
+      "min": 0,
+      "max": 1,
+      "default": 1,
+      "restart": true,
+      "description": "Parts from component mods in the parts panel and in builds. The host's mods count: a player who joins gets the shapes from the host. 1 = on, 0 = off."
+    },
+    {
+      "id": "coop_build",
+      "section": "coop",
+      "key": "build",
+      "type": "enum",
+      "choices": [
+        "spawners",
+        "everyone",
+        "admins",
+        "off"
+      ],
+      "default": "spawners",
+      "restart": true,
+      "description": "Co-op (needs Network Fixes, with redundancy on, on the host and every player): who may build on this host. spawners: whoever may spawn vehicles at a workbench (the server's vehicle spawning setting, and auth or admin). everyone, admins, or off. The host's own player always may. Only the host's setting counts."
+    },
+    {
+      "id": "coop_save",
+      "section": "coop",
+      "key": "save",
+      "type": "enum",
+      "choices": [
+        "owner",
+        "everyone",
+        "admins",
+        "off"
+      ],
+      "default": "owner",
+      "restart": true,
+      "description": "Who may save a vehicle from build mode as a file on their own computer. owner: only whoever spawned, started or loaded it; that goes for admins and the host's own player too, and opening someone else's vehicle doesn't make it yours. everyone: whoever may build. admins, or off. After a restart the host doesn't know the owners of vehicles already in the world: with owner, only the host's own player can save those, and on a dedicated server nobody. Only the host's setting counts."
+    },
+    {
+      "id": "respawn_min_ms",
+      "section": "coop",
+      "key": "respawn_min_ms",
+      "type": "int",
+      "min": 0,
+      "max": 5000,
+      "default": 1000,
+      "restart": true,
+      "description": "While other players are connected, a build respawns at most this often, in milliseconds: each respawn is sent to every player."
+    },
+    {
+      "id": "net_sim_delay_ms",
+      "section": "coop",
+      "key": "net_sim_delay_ms",
+      "type": "int",
+      "min": 0,
+      "max": 3000,
+      "default": 0,
+      "restart": true,
+      "description": "Test aid: delay the host's own player's co-op messages by this many milliseconds (0 = off)."
+    },
+    {
+      "id": "net_sim_drop_1_in_n",
+      "section": "coop",
+      "key": "net_sim_drop_1_in_n",
+      "type": "int",
+      "min": 0,
+      "max": 10000,
+      "default": 0,
+      "restart": true,
+      "description": "Test aid: lose 1 in this many of the host's messages to its own player (0 = none), to test catching up."
+    },
+    {
+      "id": "net_sim_regen_s",
+      "section": "coop",
+      "key": "net_sim_regen_s",
+      "type": "int",
+      "min": 0,
+      "max": 3600,
+      "default": 0,
+      "restart": true,
+      "description": "Test aid: the host's own player acts as if it reconnected every this many seconds (0 = never)."
+    },
+    {
+      "id": "net_selftest",
+      "section": "coop",
+      "key": "net_selftest",
+      "type": "int",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "restart": true,
+      "description": "Test aid: compare every copy of a build with the build itself and log any difference (1 = on)."
+    }
+  ]
+}

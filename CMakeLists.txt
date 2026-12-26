@@ -1,0 +1,7 @@
+cmake_minimum_required(VERSION 3.24)
+project(build_mode LANGUAGES C CXX)
+set(SWML_SDK_DIR "" CACHE PATH "SWML SDK folder (the one with SwmlMod.cmake)")
+set(CMAKE_MSVC_RUNTIME_LIBRARY "MultiThreaded$<$<CONFIG:Debug>:Debug>")
+add_subdirectory("${SWML_SDK_DIR}" swml_sdk)
+swml_add_mod(build_mode SOURCES src/build_mode.cpp)
+target_include_directories(build_mode PRIVATE src)

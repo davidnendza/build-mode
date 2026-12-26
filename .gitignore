@@ -1,0 +1,22 @@
+build/
+dist/
+__pycache__/
+*.log
+*.exe
+*.obj
+*.pdb
+*.ilk
+tools/research/
+tools/install_zip.sh
+tools/fuzz/out/
+tools/fuzz/o.txt
+tools/fuzz/strict_files.py
+tools/hud_preview/hud_cut.inc
+# notes and test scripts for the author's own group
+CODE_REVIEW.md
+COOP_TEST.md
+SERVER_TEST.md
+MOD_PARTS_PLAN.md
+# made from the game's own models: only the finished banner is published
+marketing/*
+!marketing/build_mode_banner.png
